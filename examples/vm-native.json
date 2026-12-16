@@ -1,0 +1,14 @@
+{
+  "mode": "smoke",
+  "rounds": 1,
+  "workers": 2,
+  "seed": 42,
+  "development": {
+    "benchmark": "aiopslab",
+    "mode": "native",
+    "cases": [
+      "noop_detection_hotel_reservation-1",
+      "k8s_target_port-misconfig-detection-1"
+    ]
+  }
+}

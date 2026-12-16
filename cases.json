@@ -1,0 +1,4 @@
+[
+  {"id": "stale-alert", "family": "healthy", "targetPort": 8080, "listenPort": 8080},
+  {"id": "wrong-target", "family": "port-routing", "targetPort": 80, "listenPort": 9090}
+]

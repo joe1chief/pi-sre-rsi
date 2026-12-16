@@ -1,0 +1,14 @@
+{
+  "mode": "dry-run",
+  "rounds": 2,
+  "workers": 2,
+  "seed": 42,
+  "development": {
+    "benchmark": "aiopslab",
+    "mode": "contract",
+    "cases": [
+      "noop_detection_social_network-1",
+      "k8s_target_port-misconfig-localization-1"
+    ]
+  }
+}

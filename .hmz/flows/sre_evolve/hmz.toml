@@ -1,0 +1,7 @@
+format = "0"
+type = "flow"
+id = "sre_evolve"
+name = "SRE single campaign"
+
+[entries.main]
+function = "entry:sre_evolve"
