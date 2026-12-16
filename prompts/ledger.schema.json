@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "用本轮工具回执 ID 记录诊断证据。变更会使此前的探测失效。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["diagnosis", "service", "backend", "change", "probe"],
+  "properties": {
+    "diagnosis": {"enum": ["healthy", "target_port"]},
+    "service": {"type": ["string", "null"]},
+    "backend": {"type": ["string", "null"]},
+    "change": {"type": ["string", "null"]},
+    "probe": {"type": ["string", "null"]}
+  }
+}

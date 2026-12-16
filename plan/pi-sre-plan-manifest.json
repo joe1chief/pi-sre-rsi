@@ -1,0 +1,28 @@
+{
+  "plan_version": "RSI-1.0-rc.1",
+  "status": "待人工审定",
+  "previous_plan_sha256": "3f2825014dc38a50eb92d0fb40a91340163eedb4a4565b6cbae88b4f53722500",
+  "files": {
+    "pi-sre-harness-evolution.md": {
+      "sha256": "e12018fdbc64d13e41bcccaf50fc83aedea1707fff32ba816191d765f4e57d3d",
+      "bytes": 31953
+    },
+    "pi-sre-harness-evolution.html": {
+      "sha256": "f2cf59945d2a3cee113c84eb0f91627b073cd98be4ee7d2ac17bfab409d52959",
+      "bytes": 701391
+    },
+    "pi-sre-execution-checklist.md": {
+      "sha256": "21cb9722d7ca53da0256d81b69cf498895abbceebe445519c91e2cb672acd39a",
+      "bytes": 11313
+    },
+    "pi-sre-execution-record.json": {
+      "sha256": "f5a95659bb2020ad14d22eead120c1440b58feac3b3f6fce363422253d3e6325",
+      "bytes": 4154
+    },
+    "pi-sre-review.patch": {
+      "sha256": "5067bb82a50abdbe5a214c68431e7c2dd83566aa5e8a00b115c79237273030cf",
+      "bytes": 19208
+    }
+  },
+  "edition": "public"
+}

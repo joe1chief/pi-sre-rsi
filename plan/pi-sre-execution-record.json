@@ -1,0 +1,218 @@
+{
+  "plan_version": "RSI-1.0-rc.1",
+  "plan_sha256": "e12018fdbc64d13e41bcccaf50fc83aedea1707fff32ba816191d765f4e57d3d",
+  "checklist_sha256": "21cb9722d7ca53da0256d81b69cf498895abbceebe445519c91e2cb672acd39a",
+  "approval_ref": null,
+  "campaign_id": null,
+  "run_directory": null,
+  "round_id": null,
+  "run_id": null,
+  "tested_revision_id": null,
+  "proposal_revision_id": null,
+  "merge_sha": null,
+  "scope": "smoke",
+  "required": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13"
+  ],
+  "allowed_status": [
+    "未执行",
+    "通过",
+    "失败",
+    "阻塞"
+  ],
+  "supersedes": null,
+  "observed": {
+    "case_count": null,
+    "valid_cases": null,
+    "overlap_ms": null,
+    "evaluate_calls": null,
+    "evolve_calls": null,
+    "patches": null
+  },
+  "checks": [
+    {
+      "id": "S01",
+      "scope": "smoke",
+      "status": "未执行",
+      "observed": null,
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "id": "S02",
+      "scope": "smoke",
+      "status": "未执行",
+      "observed": null,
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "id": "S03",
+      "scope": "smoke",
+      "status": "未执行",
+      "observed": null,
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "id": "S04",
+      "scope": "smoke",
+      "status": "未执行",
+      "observed": null,
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "id": "S05",
+      "scope": "smoke",
+      "status": "未执行",
+      "observed": null,
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "id": "S06",
+      "scope": "smoke",
+      "status": "未执行",
+      "observed": null,
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "id": "S07",
+      "scope": "smoke",
+      "status": "未执行",
+      "observed": null,
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "id": "S08",
+      "scope": "smoke",
+      "status": "未执行",
+      "observed": null,
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "id": "S09",
+      "scope": "smoke",
+      "status": "未执行",
+      "observed": null,
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "id": "S10",
+      "scope": "smoke",
+      "status": "未执行",
+      "observed": null,
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "id": "S11",
+      "scope": "smoke",
+      "status": "未执行",
+      "observed": null,
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "id": "S12",
+      "scope": "smoke",
+      "status": "未执行",
+      "observed": null,
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "id": "S13",
+      "scope": "smoke",
+      "status": "未执行",
+      "observed": null,
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "id": "P01",
+      "scope": "release",
+      "status": "未执行",
+      "observed": null,
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "id": "P02",
+      "scope": "release",
+      "status": "未执行",
+      "observed": null,
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "id": "P03",
+      "scope": "release",
+      "status": "未执行",
+      "observed": null,
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "id": "P04",
+      "scope": "release",
+      "status": "未执行",
+      "observed": null,
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "id": "P05",
+      "scope": "release",
+      "status": "未执行",
+      "observed": null,
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "id": "R01",
+      "scope": "research",
+      "status": "未执行",
+      "observed": null,
+      "evidence": [],
+      "reason": null
+    },
+    {
+      "id": "R02",
+      "scope": "research",
+      "status": "未执行",
+      "observed": null,
+      "evidence": [],
+      "reason": null
+    }
+  ],
+  "evidence_fields": [
+    "path_or_event",
+    "sha256",
+    "lines",
+    "source_kind"
+  ],
+  "result": {
+    "smoke": null,
+    "patch_restored": null,
+    "promotion": null,
+    "recursive_improvement": null
+  }
+}
